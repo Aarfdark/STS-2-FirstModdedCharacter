@@ -256,5 +256,11 @@
   "MYFIRSTCHARACTER-RANSACK.title": "Ransack",
 
   "MYFIRSTCHARACTER-FLICK.description": "#Deal !D! damage.",
-  "MYFIRSTCHARACTER-FLICK.title": "Flick"
+  "MYFIRSTCHARACTER-FLICK.title": "Flick",
+
+  "MYFIRSTCHARACTER-DRINKING_PROBLEM.description": "#Use !Potions! random {Potions:plural:potion|potions}",
+  "MYFIRSTCHARACTER-DRINKING_PROBLEM.title": "Drinking Problem",
+
+  "MYFIRSTCHARACTER-YUCKY_GAMBLE.description": "#Gain 6 [E].",
+  "MYFIRSTCHARACTER-YUCKY_GAMBLE.title": "Yucky Gamble"
 }

@@ -10,6 +10,7 @@ using MegaCrit.Sts2.Core.Models.CardPools;
 using MegaCrit.Sts2.Core.Models.Events;
 using MegaCrit.Sts2.Core.Models.RelicPools;
 using MegaCrit.Sts2.Core.Models.Relics;
+using MegaCrit.Sts2.Core.Random;
 using MegaCrit.Sts2.Core.Rewards;
 using MegaCrit.Sts2.Core.ValueProps;
 using MyFirstCharacter.MyFirstCharacterCode.Cards;
@@ -45,10 +46,16 @@ public class NeowsBounty() : MyFirstCharacterRelic
         
         // grab every Neow relic
         List<RelicModel> validRelics = GetValidRelics(Owner).ToList();
-        Owner.PlayerRng.Rewards.Shuffle(validRelics);
+        // Owner.PlayerRng.Rewards.Shuffle(validRelics);
 
-        foreach (var relic in validRelics)
+        for (int i = 0; i < validRelics.Count; i++)
+        {
+            // var relic = Owner.PlayerRng.Rewards.WeightedNextItem(validRelics, 
+            //     Func<RelicModel?,float>
+            // );
+            var relic = validRelics[i];
             await RelicCmd.Obtain(relic, Owner);
+        }
         
         await CardPileCmd.AddCurseToDeck<Sorrow>(Owner);
     }

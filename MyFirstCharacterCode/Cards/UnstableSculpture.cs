@@ -16,7 +16,7 @@ public class UnstableSculpture() : MyFirstCharacterCard(2,
     TargetType.Self)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [];
-
+    
     protected override async Task OnPlay(
         PlayerChoiceContext choiceContext,
         CardPlay play)
@@ -28,18 +28,9 @@ public class UnstableSculpture() : MyFirstCharacterCard(2,
             await Cmd.CustomScaledWait(0.5f, 0.75f);
         }
         
-        RelicModel mutable = RelicFactory.PullNextRelicFromFront(Owner).ToMutable();
+        RelicModel mutable = RelicFactory.PullNextRelicForRewardFromFront(Owner).ToMutable();
         mutable.IsWax = true;
         await RelicCmd.Obtain(mutable, Owner);
-    }
-
-    public override async Task AfterCombatEnd(CombatRoom room)
-    {
-        // RelicModel? relic = Owner.Relics.FirstOrDefault(r => r.IsWax && !r.IsMelted);
-        // if (relic == null)
-        //     return;
-        // await RelicCmd.Melt(relic);
-        // await Cmd.CustomScaledWait(0.5f, 0.75f);
     }
 
     protected override void OnUpgrade()
