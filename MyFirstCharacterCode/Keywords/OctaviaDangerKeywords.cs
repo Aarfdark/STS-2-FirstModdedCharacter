@@ -13,5 +13,8 @@ public class OctaviaDangerKeywords
     
     [CustomEnum, KeywordProperties(AutoKeywordPosition.Before)]
     public static CardKeyword Sempiternal;
+    
+    [CustomEnum, KeywordProperties(AutoKeywordPosition.After)]
+    public static CardKeyword Discount;
 
 }

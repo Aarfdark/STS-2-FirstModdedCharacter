@@ -262,5 +262,8 @@
   "MYFIRSTCHARACTER-DRINKING_PROBLEM.title": "Drinking Problem",
 
   "MYFIRSTCHARACTER-YUCKY_GAMBLE.description": "#Gain 6 [E].",
-  "MYFIRSTCHARACTER-YUCKY_GAMBLE.title": "Yucky Gamble"
+  "MYFIRSTCHARACTER-YUCKY_GAMBLE.title": "Yucky Gamble",
+
+  "MYFIRSTCHARACTER-SLAPJACK.description": "#Deal !D! damage to ALL enemies.",
+  "MYFIRSTCHARACTER-SLAPJACK.title": "Slapjack"
 }
