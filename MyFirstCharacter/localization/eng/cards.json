@@ -37,7 +37,7 @@
   "MYFIRSTCHARACTER-BITE.description": "#Deal !D! damage !Repeat! times. If this card was played via [gold]Ashbound[/gold], play it again.",
   "MYFIRSTCHARACTER-BITE.title": "Bite",
 
-  "MYFIRSTCHARACTER-SHOTS.description": "#If this is the first card you play this turn apply !DemisePower! *Demise to ALL enemies.\n*Randomize the cost of all cards in your *Hand this turn.",
+  "MYFIRSTCHARACTER-SHOTS.description": "#If this is the first card you play this turn apply !DemisePower! *Demise to ALL enemies and *Randomize the cost of all cards in your *Hand this turn.",
   "MYFIRSTCHARACTER-SHOTS.title": "Shots",
 
   "MYFIRSTCHARACTER-REPOSITIONING_STRIKE.description": "#Deal !D! damage. This card's cost is equal to its position in your [gold]Hand[/gold]+-1+.",
@@ -284,5 +284,8 @@
   "MYFIRSTCHARACTER-BARGAIN.selectionScreenPrompt": "#Choose a card to add *Discount to.",
 
   "MYFIRSTCHARACTER-AVALANCHE.description": "#Deal !D! damage to ALL enemies.\nPlay ALL cards with *Retain in your [gold]Hand[/gold].",
-  "MYFIRSTCHARACTER-AVALANCHE.title": "Avalanche"
+  "MYFIRSTCHARACTER-AVALANCHE.title": "Avalanche",
+
+  "MYFIRSTCHARACTER-PATCHWORK.description": "#Whenever you play a card with a [gold]Keyword[/gold], add a random card with a *Keyword to your [gold]Hand[/gold].",
+  "MYFIRSTCHARACTER-PATCHWORK.title": "Patchwork"
 }

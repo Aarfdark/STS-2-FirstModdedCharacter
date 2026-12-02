@@ -124,5 +124,10 @@
 
   "MYFIRSTCHARACTER-AD_HOC_POWER.description": "#At the end of your turn, add *Discount to X random cards without *Discount in your [gold]Hand[/gold].",
   "MYFIRSTCHARACTER-AD_HOC_POWER.smartDescription": "#At the end of your turn, add *Discount to [blue]{Amount}[/blue] random cards without *Discount in your [gold]Hand[/gold].",
-  "MYFIRSTCHARACTER-AD_HOC_POWER.title": "Ad-Hoc"
+  "MYFIRSTCHARACTER-AD_HOC_POWER.title": "Ad-Hoc",
+
+  "MYFIRSTCHARACTER-PATCHWORK_POWER.description": "#Whenever you play a card with a [gold]Keyword[/gold], add a random card to with a *Keyword your [gold]Hand[/gold].",
+  "MYFIRSTCHARACTER-PATCHWORK_POWER.smartDescription": "#Whenever you a card with a [gold]Keyword[/gold], add {Amount} random {Amount:plural:card|cards} with a *Keyword to your [gold]Hand[/gold].",
+  "MYFIRSTCHARACTER-PATCHWORK_POWER.title": "Patchwork"
+
 }
