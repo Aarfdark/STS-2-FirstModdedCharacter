@@ -121,12 +121,6 @@ public class GoWhiteBoyGo() : MyFirstCharacterCard(1,
           ModelDb.Card<WroughtInWar>()
         };
         
-        // IEnumerable<CardModel> forCombat = CardFactory.GetForCombat(
-        //     Owner, list.SelectMany((Func<CardPoolModel, IEnumerable<CardModel>>)
-        //         (c => c.GetUnlockedCards(Owner.UnlockState, Owner.RunState.CardMultiplayerConstraint))),
-        //     CardPile.MaxCardsInHand - CardPile.GetCards(Owner, PileType.Hand).Count(), Owner.RunState.Rng.CombatCardGeneration)
-        //     .ToList();
-        
         IEnumerable<CardModel> forCombat = CardFactory.GetForCombat(
             Owner, list.SelectMany((Func<CardPoolModel, IEnumerable<CardModel>>)
                 (c => c.GetUnlockedCards(Owner.UnlockState, Owner.RunState.CardMultiplayerConstraint).Where( 

@@ -273,9 +273,13 @@
   "MYFIRSTCHARACTER-CLEARANCE.description": "#Deal !D! damage.\nWhenever you play a card, reduce this card's cost this turn by the number of *Keywords on it.",
   "MYFIRSTCHARACTER-CLEARANCE.title": "Clearance",
 
-  "MYFIRSTCHARACTER-GO_WHITE_BOY_GO.description": "#Fill your [gold]Hand[/gold] with random{IfUpgraded:show: upgraded|} Regent cards.",
+  "MYFIRSTCHARACTER-GO_WHITE_BOY_GO.description": "#Fill your [gold]Hand[/gold] with random{IfUpgraded:show: upgraded|} *Regent cards.",
   "MYFIRSTCHARACTER-GO_WHITE_BOY_GO.title": "Go White Boy Go",
 
   "MYFIRSTCHARACTER-READ_THE_ROOM.description": "#ALL enemies lose *Strength equal to their [gold]Charm[/gold].",
-  "MYFIRSTCHARACTER-READ_THE_ROOM.title": "Read The Room"
+  "MYFIRSTCHARACTER-READ_THE_ROOM.title": "Read The Room",
+
+  "MYFIRSTCHARACTER-BARGAIN.description": "#Deal !D! damage.\nAdd *Discount to a card in your [gold]Hand[/gold]- this turn-.",
+  "MYFIRSTCHARACTER-BARGAIN.title": "Bargain",
+  "MYFIRSTCHARACTER-BARGAIN.selectionScreenPrompt": "#Choose a card to add *Discount to."
 }
