@@ -281,5 +281,8 @@
 
   "MYFIRSTCHARACTER-BARGAIN.description": "#Deal !D! damage.\nAdd *Discount to a card in your [gold]Hand[/gold]- this turn-.",
   "MYFIRSTCHARACTER-BARGAIN.title": "Bargain",
-  "MYFIRSTCHARACTER-BARGAIN.selectionScreenPrompt": "#Choose a card to add *Discount to."
+  "MYFIRSTCHARACTER-BARGAIN.selectionScreenPrompt": "#Choose a card to add *Discount to.",
+
+  "MYFIRSTCHARACTER-AVALANCHE.description": "#Deal !D! damage to ALL enemies.\nPlay ALL cards with *Retain in your [gold]Hand[/gold].",
+  "MYFIRSTCHARACTER-AVALANCHE.title": "Avalanche"
 }
