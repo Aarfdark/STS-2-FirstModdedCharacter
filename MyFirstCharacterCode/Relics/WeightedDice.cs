@@ -17,7 +17,7 @@ public class WeightedDice() : MyFirstCharacterRelic
 {
     public override RelicRarity Rarity =>
         RelicRarity.Rare;
-    protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromKeyword(OctaviaDangerKeywords.Rigged)];
+    protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromKeyword(DangerKeywords.Rigged)];
     public override async Task AfterPlayerTurnStart(PlayerChoiceContext choiceContext, Player player)
     {
         List<CardModel> hand = PileType.Hand.GetPile(Owner).Cards.ToList();
@@ -41,7 +41,7 @@ public class WeightedDice() : MyFirstCharacterRelic
                 }
                 flag1 = !flag2;
             }
-            return flag1 && !c.Keywords.Contains(OctaviaDangerKeywords.Rigged);
+            return flag1 && !c.Keywords.Contains(DangerKeywords.Rigged);
         })).ToList();
         
         List<CardModel> list3 = list2.Where((Func<CardModel, bool>) (c =>
@@ -67,7 +67,7 @@ public class WeightedDice() : MyFirstCharacterRelic
             return;
 
         Flash();
-        card.AddKeyword(OctaviaDangerKeywords.Rigged);
+        card.AddKeyword(DangerKeywords.Rigged);
         CardCmd.Preview(card);
     }
 }

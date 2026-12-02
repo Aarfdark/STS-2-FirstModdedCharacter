@@ -13,7 +13,7 @@ public class ShowerOfBlows() : MyFirstCharacterCard(3,
     TargetType.AllEnemies)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(12, ValueProp.Move)];
-    public override IEnumerable<CardKeyword> CanonicalKeywords => [OctaviaDangerKeywords.Ashbound];
+    public override IEnumerable<CardKeyword> CanonicalKeywords => [DangerKeywords.Ashbound];
 
     protected override async Task OnPlay(
         PlayerChoiceContext choiceContext,

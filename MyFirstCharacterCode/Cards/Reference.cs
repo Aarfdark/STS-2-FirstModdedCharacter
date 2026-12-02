@@ -25,12 +25,13 @@ public class Reference() : MyFirstCharacterCard(2,
         CardKeyword.Innate,
         CardKeyword.Retain,
         CardKeyword.Sly,
-        OctaviaDangerKeywords.Rigged,
-        OctaviaDangerKeywords.Ashbound,
-        OctaviaDangerKeywords.Sempiternal
+        DangerKeywords.Rigged,
+        DangerKeywords.Ashbound,
+        DangerKeywords.Sempiternal,
+        DangerKeywords.Discount
     ];
-    
-    public override async Task AfterRoomEntered(AbstractRoom room)
+
+    public override async Task BeforeRoomEntered(AbstractRoom room)
     {
         if (!(room is CombatRoom))
             return;
@@ -47,7 +48,36 @@ public class Reference() : MyFirstCharacterCard(2,
             Log.Info(randKeyword.ToString());
         }
 
-        CardCmd.ApplyKeyword(this, randKeywords);
+        foreach (var keyword in randKeywords)
+            AddKeyword(keyword);
+    }
+
+    // public override async Task AfterRoomEntered(AbstractRoom room)
+    // {
+        // if (!(room is CombatRoom))
+        //     return;
+        // Log.Info("HELLO WE ARE IN A COMBAT ROOM RIGHT NOW");
+        // var tempDuplicate = potentialKeys;
+        // CardKeyword[] randKeywords = new CardKeyword[DynamicVars["Keywords"].IntValue];
+        // for (int i = 0; i < DynamicVars["Keywords"].IntValue; i++)
+        // {
+        //     // adds a random keyword
+        //     int randIndex = Owner.RunState.Rng.Niche.NextInt(tempDuplicate.Count());
+        //     CardKeyword randKeyword = tempDuplicate.ElementAtOrDefault(randIndex);
+        //     tempDuplicate = tempDuplicate.Where(k => k != randKeyword).ToList();
+        //     randKeywords[i] = randKeyword;
+        //     Log.Info(randKeyword.ToString());
+        // }
+        //
+        // foreach (var keyword in randKeywords)
+        //     AddKeyword(keyword);
+        // CardCmd.ApplyKeyword(this, randKeywords);
+    // }
+
+    public override async Task AfterCombatEnd(CombatRoom room)
+    {
+        foreach (var keyword in Keywords)
+            RemoveKeyword(keyword);
     }
 
     protected override async Task OnPlay(

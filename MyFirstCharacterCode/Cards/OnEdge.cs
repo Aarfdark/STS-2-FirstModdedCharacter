@@ -14,7 +14,7 @@ public class OnEdge() : MyFirstCharacterCard(3,
     TargetType.Self)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [new BlockVar(16, ValueProp.Move)];
-    public override IEnumerable<CardKeyword> CanonicalKeywords => [OctaviaDangerKeywords.Sempiternal];
+    public override IEnumerable<CardKeyword> CanonicalKeywords => [DangerKeywords.Sempiternal];
 
     protected override async Task OnPlay(
         PlayerChoiceContext choiceContext,

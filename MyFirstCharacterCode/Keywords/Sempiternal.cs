@@ -16,7 +16,7 @@ public class Sempiternal() : CustomSingletonModel(HookType.Combat)
         
         List<CardModel> sempiternalCards = [];
         foreach (var card in PileType.Exhaust.GetPile(player).Cards)
-            if (card.Keywords.Contains(OctaviaDangerKeywords.Sempiternal))
+            if (card.Keywords.Contains(DangerKeywords.Sempiternal))
                 sempiternalCards.Add(card);
         
         foreach (var card in sempiternalCards)

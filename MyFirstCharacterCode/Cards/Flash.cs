@@ -20,7 +20,7 @@ public class Flash() : MyFirstCharacterCard(3,
     TargetType.AllEnemies)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [new BlockVar(12, ValueProp.Move), new DamageVar(12, ValueProp.Move), new PowerVar<CharmPower>(4)];
-    public override IEnumerable<CardKeyword> CanonicalKeywords => [OctaviaDangerKeywords.Rigged];
+    public override IEnumerable<CardKeyword> CanonicalKeywords => [DangerKeywords.Rigged];
     public override bool GainsBlock => true;
     protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromPower<CharmPower>()];
     protected override async Task OnPlay(

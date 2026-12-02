@@ -15,7 +15,7 @@ public class Tlc() : MyFirstCharacterCard(1,
     TargetType.AnyEnemy)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [new PowerVar<CharmPower>(6), new HealVar(15)];
-    public override IEnumerable<CardKeyword> CanonicalKeywords => [OctaviaDangerKeywords.Ashbound];
+    public override IEnumerable<CardKeyword> CanonicalKeywords => [DangerKeywords.Ashbound];
     protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromPower<CharmPower>()];
     protected override async Task OnPlay(
         PlayerChoiceContext choiceContext,

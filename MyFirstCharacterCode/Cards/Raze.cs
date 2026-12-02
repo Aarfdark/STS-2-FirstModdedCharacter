@@ -23,7 +23,7 @@ public class Raze() : MyFirstCharacterCard(1,
         new RepeatVar(1)
     ];
 
-    public override IEnumerable<CardKeyword> CanonicalKeywords => [OctaviaDangerKeywords.Ashbound];
+    public override IEnumerable<CardKeyword> CanonicalKeywords => [DangerKeywords.Ashbound];
     protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromKeyword(CardKeyword.Exhaust)];
     public override async Task AfterCardExhausted(PlayerChoiceContext choiceContext, CardModel card, bool causedByEthereal)
     {

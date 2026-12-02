@@ -19,7 +19,7 @@ public class Bite() : MyFirstCharacterCard(2,
     TargetType.AnyEnemy), IOnCardPlayedViaAshbound
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(4, ValueProp.Move), new RepeatVar(3)];
-    public override IEnumerable<CardKeyword> CanonicalKeywords => [OctaviaDangerKeywords.Ashbound];
+    public override IEnumerable<CardKeyword> CanonicalKeywords => [DangerKeywords.Ashbound];
     protected override async Task OnPlay(
         PlayerChoiceContext choiceContext,
         CardPlay play)

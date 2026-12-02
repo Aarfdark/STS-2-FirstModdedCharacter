@@ -24,7 +24,7 @@ public class SacrificialEffigy() : MyFirstCharacterRelic, IOnCardPlayedViaAshbou
     
     public async Task OnCardPlayedViaAshbound(ICombatState combatState, PlayerChoiceContext choiceContext, CardModel card)
     {
-        if (card.Keywords.Contains(OctaviaDangerKeywords.Ashbound))
+        if (card.Keywords.Contains(DangerKeywords.Ashbound))
             await CreatureCmd.GainBlock(Owner.Creature, DynamicVars.Block, null);
     }
 }

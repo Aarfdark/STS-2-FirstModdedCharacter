@@ -12,7 +12,7 @@ public class Rigged() : CustomSingletonModel(HookType.Combat)
     {
         if (player == null || PileType.Draw.GetPile(player).IsEmpty)
             return;
-        if (PileType.Draw.GetPile(player).Cards.FirstOrDefault()!.Keywords.Contains(OctaviaDangerKeywords.Rigged))
+        if (PileType.Draw.GetPile(player).Cards.FirstOrDefault()!.Keywords.Contains(DangerKeywords.Rigged))
             await CardPileCmd.AutoPlayFromDrawPile(choiceContext, player, 1, CardPilePosition.Top, false);
     }
 }

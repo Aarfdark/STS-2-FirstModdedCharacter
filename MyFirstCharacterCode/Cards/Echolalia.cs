@@ -16,7 +16,7 @@ public class Echolalia() : MyFirstCharacterCard(2,
     TargetType.AnyEnemy)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(3, ValueProp.Move)];
-    public override IEnumerable<CardKeyword> CanonicalKeywords => [OctaviaDangerKeywords.Ashbound, OctaviaDangerKeywords.Rigged, OctaviaDangerKeywords.Sempiternal];
+    public override IEnumerable<CardKeyword> CanonicalKeywords => [DangerKeywords.Ashbound, DangerKeywords.Rigged, DangerKeywords.Sempiternal];
 
     protected override async Task OnPlay(
         PlayerChoiceContext choiceContext,

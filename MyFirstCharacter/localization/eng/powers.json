@@ -120,5 +120,9 @@
 
   "MYFIRSTCHARACTER-HOLY_SCRAP_POWER.description": "#Whenever you play a [gold]Scrap[/gold], gain 1 *Strength this turn.",
   "MYFIRSTCHARACTER-HOLY_SCRAP_POWER.smartDescription": "#Whenever you play a [gold]Scrap[/gold], gain {Amount} *Strength this turn.",
-  "MYFIRSTCHARACTER-HOLY_SCRAP_POWER.title": "Holy Scrap"
+  "MYFIRSTCHARACTER-HOLY_SCRAP_POWER.title": "Holy Scrap",
+
+  "MYFIRSTCHARACTER-AD_HOC_POWER.description": "#At the end of your turn, add *Discount to X random cards without *Discount in your [gold]Hand[/gold].",
+  "MYFIRSTCHARACTER-AD_HOC_POWER.smartDescription": "#At the end of your turn, add *Discount to [blue]{Amount}[/blue] random cards without *Discount in your [gold]Hand[/gold].",
+  "MYFIRSTCHARACTER-AD_HOC_POWER.title": "Ad-Hoc"
 }

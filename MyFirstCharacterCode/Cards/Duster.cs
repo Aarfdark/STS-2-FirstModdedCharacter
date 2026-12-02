@@ -18,7 +18,7 @@ public class Duster() : MyFirstCharacterCard(1,
     TargetType.Self), IOnCardPlayedViaAshbound
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [new BlockVar(7, ValueProp.Move), new DynamicVar("Turns", 1)];
-    public override IEnumerable<CardKeyword> CanonicalKeywords => [OctaviaDangerKeywords.Ashbound];
+    public override IEnumerable<CardKeyword> CanonicalKeywords => [DangerKeywords.Ashbound];
     private Decimal _blockAmount;
     
     protected override async Task OnPlay(

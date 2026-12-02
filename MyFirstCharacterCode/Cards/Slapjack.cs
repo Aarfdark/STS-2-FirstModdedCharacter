@@ -13,7 +13,7 @@ public class Slapjack() : MyFirstCharacterCard(2,
     TargetType.AllEnemies)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(10, ValueProp.Move)];
-    public override IEnumerable<CardKeyword> CanonicalKeywords => [OctaviaDangerKeywords.Discount];
+    public override IEnumerable<CardKeyword> CanonicalKeywords => [DangerKeywords.Discount];
 
     protected override async Task OnPlay(
         PlayerChoiceContext choiceContext,

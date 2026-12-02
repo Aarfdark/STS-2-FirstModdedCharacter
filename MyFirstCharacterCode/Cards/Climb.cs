@@ -30,6 +30,6 @@ public class Climb() : MyFirstCharacterCard(1,
 
     protected override void OnUpgrade()
     {
-        AddKeyword(OctaviaDangerKeywords.Ashbound);
+        AddKeyword(DangerKeywords.Ashbound);
     }
 }

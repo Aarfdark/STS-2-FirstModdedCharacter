@@ -18,7 +18,7 @@ public class Discount() : CustomSingletonModel(HookType.Combat)
         var hand = PileType.Hand.GetPile(player);
         foreach (var card in hand.Cards)
         {
-            if (card.Keywords.Contains(OctaviaDangerKeywords.Discount))
+            if (card.Keywords.Contains(DangerKeywords.Discount))
             {
                 if (!card.EnergyCost.CostsX)
                     card.EnergyCost.AddUntilPlayed(-1);

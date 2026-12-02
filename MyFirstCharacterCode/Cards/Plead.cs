@@ -14,7 +14,7 @@ public class Plead() : MyFirstCharacterCard(2,
     TargetType.AnyEnemy)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [new PowerVar<CharmPower>(5)];
-    public override IEnumerable<CardKeyword> CanonicalKeywords => [OctaviaDangerKeywords.Rigged];
+    public override IEnumerable<CardKeyword> CanonicalKeywords => [DangerKeywords.Rigged];
     protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromPower<CharmPower>()];
     protected override async Task OnPlay(
         PlayerChoiceContext choiceContext,

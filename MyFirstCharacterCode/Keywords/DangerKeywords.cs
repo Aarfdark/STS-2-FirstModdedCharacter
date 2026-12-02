@@ -3,7 +3,7 @@ using MegaCrit.Sts2.Core.Entities.Cards;
 
 namespace MyFirstCharacter.MyFirstCharacterCode.Keywords;
 
-public class OctaviaDangerKeywords
+public class DangerKeywords
 {
     [CustomEnum, KeywordProperties(AutoKeywordPosition.Before)] 
     public static CardKeyword Ashbound;

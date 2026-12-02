@@ -33,12 +33,12 @@ public class Ashbound() : CustomSingletonModel(HookType.Combat)
         
         // TODO: fix exhaust bug
 
-        if (card.Keywords.Contains(OctaviaDangerKeywords.Ashbound) && !_cardsPlayedViaAshbound.Contains(card))
+        if (card.Keywords.Contains(DangerKeywords.Ashbound) && !_cardsPlayedViaAshbound.Contains(card))
         {
             _ashboundWasPlayed = true;
             _cardsPlayedViaAshbound.Add(card);
             await CardCmd.AutoPlay(choiceContext, card, null);
-            await OctaviaDangerHooks.OnCardPlayedViaAshbound(
+            await DangerHooks.OnCardPlayedViaAshbound(
                 card.Owner.Creature.CombatState, choiceContext, card);
             Log.Info("JUST PLAYED " + card.Title + " WITH ASHBOUND");
         }

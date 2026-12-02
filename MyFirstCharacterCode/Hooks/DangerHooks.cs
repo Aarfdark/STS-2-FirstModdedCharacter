@@ -5,7 +5,7 @@ using MegaCrit.Sts2.Core.Models;
 
 namespace MyFirstCharacter.MyFirstCharacterCode.Hooks;
 
-public static class OctaviaDangerHooks
+public static class DangerHooks
 {
     // gets registered Hooks and executes them
     private static async Task Dispatch<T>(

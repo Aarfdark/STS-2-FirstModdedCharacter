@@ -15,7 +15,7 @@ public class ZenGarden() : MyFirstCharacterRelic
 {
     public override RelicRarity Rarity =>
         RelicRarity.Uncommon;
-    protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromKeyword(OctaviaDangerKeywords.Sempiternal)];
+    protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromKeyword(DangerKeywords.Sempiternal)];
     public override async Task AfterPlayerTurnStart(PlayerChoiceContext choiceContext, Player player)
     {
         if (player != Owner || Owner. PlayerCombatState == null || Owner.PlayerCombatState.TurnNumber != 1)
@@ -23,6 +23,6 @@ public class ZenGarden() : MyFirstCharacterRelic
         var prefs = new CardSelectorPrefs(SelectionScreenPrompt, 1, 1);
         var card = (await CardSelectCmd.FromHand(
             choiceContext, player, prefs, null, this)).ToList();
-        CardCmd.ApplyKeyword(card[0], OctaviaDangerKeywords.Sempiternal);
+        CardCmd.ApplyKeyword(card[0], DangerKeywords.Sempiternal);
     }
 }

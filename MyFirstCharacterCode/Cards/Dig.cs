@@ -15,7 +15,7 @@ public class Dig() : MyFirstCharacterCard(2,
     TargetType.Self)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [new BlockVar(8, ValueProp.Move), new EnergyVar(1)];
-    public override IEnumerable<CardKeyword> CanonicalKeywords => [OctaviaDangerKeywords.Rigged];
+    public override IEnumerable<CardKeyword> CanonicalKeywords => [DangerKeywords.Rigged];
     public override bool GainsBlock => true;
 
     protected override async Task OnPlay(

@@ -17,7 +17,7 @@ public class LevelingStrike() : MyFirstCharacterCard(1,
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(8, ValueProp.Move)];
     protected override HashSet<CardTag> CanonicalTags => [CardTag.Strike];
-    protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromKeyword(OctaviaDangerKeywords.Sempiternal)];
+    protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromKeyword(DangerKeywords.Sempiternal)];
     protected override async Task OnPlay(
         PlayerChoiceContext choiceContext,
         CardPlay play)
@@ -29,10 +29,10 @@ public class LevelingStrike() : MyFirstCharacterCard(1,
             .Execute(choiceContext);
         
         CardSelectorPrefs prefs = new CardSelectorPrefs(SelectionScreenPrompt, 1);
-        CardModel? card = (await CardSelectCmd.FromHand(choiceContext, Owner, prefs, (Func<CardModel, bool>) (c => !c.Keywords.Contains(OctaviaDangerKeywords.Sempiternal)), this)).FirstOrDefault();
+        CardModel? card = (await CardSelectCmd.FromHand(choiceContext, Owner, prefs, (Func<CardModel, bool>) (c => !c.Keywords.Contains(DangerKeywords.Sempiternal)), this)).FirstOrDefault();
         if (card == null)
             return;
-        CardCmd.ApplyKeyword(card, OctaviaDangerKeywords.Sempiternal);
+        CardCmd.ApplyKeyword(card, DangerKeywords.Sempiternal);
     }
 
     protected override void OnUpgrade()

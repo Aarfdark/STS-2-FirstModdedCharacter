@@ -12,7 +12,7 @@ public class Yearn() : MyFirstCharacterCard(2,
     TargetType.Self)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [new CardsVar(4)];
-    public override IEnumerable<CardKeyword> CanonicalKeywords => [OctaviaDangerKeywords.Ashbound];
+    public override IEnumerable<CardKeyword> CanonicalKeywords => [DangerKeywords.Ashbound];
 
     protected override async Task OnPlay(
         PlayerChoiceContext choiceContext,
