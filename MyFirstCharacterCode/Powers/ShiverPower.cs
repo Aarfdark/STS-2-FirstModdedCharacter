@@ -9,7 +9,7 @@ using MyFirstCharacter.MyFirstCharacterCode.Powers;
 
 namespace MyFirstCharacter.MyFirstCharacterCode.Powers;
 
-public class QuiverPower() : MyFirstCharacterPower
+public class ShiverPower() : MyFirstCharacterPower
 {
     public override PowerType Type =>
         PowerType.Buff;

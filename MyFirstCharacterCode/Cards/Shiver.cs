@@ -9,22 +9,22 @@ using MyFirstCharacter.MyFirstCharacterCode.Powers;
 
 namespace MyFirstCharacter.MyFirstCharacterCode.Cards;
 
-public class Quiver() : MyFirstCharacterCard(1,
+public class Shiver() : MyFirstCharacterCard(1,
     CardType.Power, CardRarity.Uncommon,
     TargetType.Self)
 {
-    protected override IEnumerable<DynamicVar> CanonicalVars => [new PowerVar<QuiverPower>(1)];
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new PowerVar<ShiverPower>(1)];
     protected override IEnumerable<IHoverTip> ExtraHoverTips => [HoverTipFactory.FromPower<CharmPower>(), HoverTipFactory.FromPower<WeakPower>()];
     protected override async Task OnPlay(
         PlayerChoiceContext choiceContext,
         CardPlay play)
     {
-        await PowerCmd.Apply<QuiverPower>(choiceContext, Owner.Creature, 
-            DynamicVars["QuiverPower"].BaseValue, Owner.Creature, null);
+        await PowerCmd.Apply<ShiverPower>(choiceContext, Owner.Creature, 
+            DynamicVars["ShiverPower"].BaseValue, Owner.Creature, null);
     }
 
     protected override void OnUpgrade()
     {
-        DynamicVars["QuiverPower"].UpgradeValueBy(1);
+        DynamicVars["ShiverPower"].UpgradeValueBy(1);
     }
 }
