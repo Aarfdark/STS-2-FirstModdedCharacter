@@ -35,7 +35,7 @@ public class MyFirstCharacter : PlaceholderCharacterModel
         // ModelDb.Card<DefendDanger>(),
         // ModelDb.Card<Twinkle>(),
         // ModelDb.Card<Reorganize>(),
-        ModelDb.Card<Reference>(),
+        ModelDb.Card<NicheReference>(),
         ModelDb.Card<Soul>(),
         ModelDb.Card<Soul>(),
         ModelDb.Card<Soul>(),

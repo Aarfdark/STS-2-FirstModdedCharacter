@@ -9,7 +9,6 @@ using MyFirstCharacter.MyFirstCharacterCode.Powers;
 
 namespace MyFirstCharacter.MyFirstCharacterCode.Cards;
 
-
 [Pool(typeof(ColorlessCardPool))]
 public class NeverPunished() : MyFirstCharacterCard(0,
     CardType.Power, CardRarity.Token,

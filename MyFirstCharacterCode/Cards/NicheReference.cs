@@ -13,13 +13,13 @@ using MyFirstCharacter.MyFirstCharacterCode.Keywords;
 
 namespace MyFirstCharacter.MyFirstCharacterCode.Cards;
 [Pool(typeof(ColorlessCardPool))]
-public class Reference() : MyFirstCharacterCard(2,
+public class NicheReference() : MyFirstCharacterCard(2,
     CardType.Attack, CardRarity.Uncommon,
     TargetType.AnyEnemy)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(17, ValueProp.Move), new DynamicVar("Keywords", 1)];
 
-    private IEnumerable<CardKeyword> potentialKeys = [
+    private readonly IEnumerable<CardKeyword> _potentialKeys = [
         CardKeyword.Exhaust,
         CardKeyword.Ethereal,
         CardKeyword.Innate,
@@ -35,8 +35,7 @@ public class Reference() : MyFirstCharacterCard(2,
     {
         if (!(room is CombatRoom))
             return;
-        Log.Info("HELLO WE ARE IN A COMBAT ROOM RIGHT NOW");
-        var tempDuplicate = potentialKeys;
+        var tempDuplicate = _potentialKeys.ToList();
         CardKeyword[] randKeywords = new CardKeyword[DynamicVars["Keywords"].IntValue];
         for (int i = 0; i < DynamicVars["Keywords"].IntValue; i++)
         {
@@ -45,34 +44,11 @@ public class Reference() : MyFirstCharacterCard(2,
             CardKeyword randKeyword = tempDuplicate.ElementAtOrDefault(randIndex);
             tempDuplicate = tempDuplicate.Where(k => k != randKeyword).ToList();
             randKeywords[i] = randKeyword;
-            Log.Info(randKeyword.ToString());
         }
 
         foreach (var keyword in randKeywords)
             AddKeyword(keyword);
     }
-
-    // public override async Task AfterRoomEntered(AbstractRoom room)
-    // {
-        // if (!(room is CombatRoom))
-        //     return;
-        // Log.Info("HELLO WE ARE IN A COMBAT ROOM RIGHT NOW");
-        // var tempDuplicate = potentialKeys;
-        // CardKeyword[] randKeywords = new CardKeyword[DynamicVars["Keywords"].IntValue];
-        // for (int i = 0; i < DynamicVars["Keywords"].IntValue; i++)
-        // {
-        //     // adds a random keyword
-        //     int randIndex = Owner.RunState.Rng.Niche.NextInt(tempDuplicate.Count());
-        //     CardKeyword randKeyword = tempDuplicate.ElementAtOrDefault(randIndex);
-        //     tempDuplicate = tempDuplicate.Where(k => k != randKeyword).ToList();
-        //     randKeywords[i] = randKeyword;
-        //     Log.Info(randKeyword.ToString());
-        // }
-        //
-        // foreach (var keyword in randKeywords)
-        //     AddKeyword(keyword);
-        // CardCmd.ApplyKeyword(this, randKeywords);
-    // }
 
     public override async Task AfterCombatEnd(CombatRoom room)
     {

@@ -11,45 +11,16 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="c9fd3728-d0ba-4a13-9855-3d3a0bf53c6f" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/AdHoc.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/Clearance.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/MyFirstCharacterCode/Powers/AdHocPower.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/GoWhiteBoyGo.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/NicheReference.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.godot/editor/filesystem_cache10" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/editor/filesystem_cache10" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.godot/uid_cache.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/uid_cache.bin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.MyFirstCharacter/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.MyFirstCharacter/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/MyFirstCharacter/localization/eng/cards.json" beforeDir="false" afterPath="$PROJECT_DIR$/MyFirstCharacter/localization/eng/cards.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/MyFirstCharacter/localization/eng/powers.json" beforeDir="false" afterPath="$PROJECT_DIR$/MyFirstCharacter/localization/eng/powers.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/Bite.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/Bite.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/Climb.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/Climb.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/Dig.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/Dig.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/Duster.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/Duster.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/Echolalia.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/Echolalia.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/Flash.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/Flash.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/Jolt.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/Jolt.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/LevelingStrike.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/LevelingStrike.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/OnEdge.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/OnEdge.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/PatchUp.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/PatchUp.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/Plead.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/Plead.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/Raze.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/Raze.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/Reference.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/Reference.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/ShowerOfBlows.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/ShowerOfBlows.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/Slapjack.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/Slapjack.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/StructuredChaos.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/StructuredChaos.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/TLC.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/TLC.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/Twinkle.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/Twinkle.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/Yearn.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/Yearn.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/NeverPunished.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/NeverPunished.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/Reference.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/Reference.cs.uid" beforeDir="false" />
       <change beforePath="$PROJECT_DIR$/MyFirstCharacterCode/Character/MyFirstCharacter.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MyFirstCharacterCode/Character/MyFirstCharacter.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/MyFirstCharacterCode/Hooks/OctaviaDangerHooks.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MyFirstCharacterCode/Hooks/DangerHooks.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/MyFirstCharacterCode/Hooks/OctaviaDangerHooks.cs.uid" beforeDir="false" afterPath="$PROJECT_DIR$/MyFirstCharacterCode/Hooks/DangerHooks.cs.uid" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/MyFirstCharacterCode/Keywords/Ashbound.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MyFirstCharacterCode/Keywords/Ashbound.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/MyFirstCharacterCode/Keywords/Discount.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MyFirstCharacterCode/Keywords/Discount.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/MyFirstCharacterCode/Keywords/OctaviaDangerKeywords.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MyFirstCharacterCode/Keywords/DangerKeywords.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/MyFirstCharacterCode/Keywords/OctaviaDangerKeywords.cs.uid" beforeDir="false" afterPath="$PROJECT_DIR$/MyFirstCharacterCode/Keywords/DangerKeywords.cs.uid" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/MyFirstCharacterCode/Keywords/Rigged.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MyFirstCharacterCode/Keywords/Rigged.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/MyFirstCharacterCode/Keywords/Sempiternal.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MyFirstCharacterCode/Keywords/Sempiternal.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/MyFirstCharacterCode/Relics/SacrificialEffigy.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MyFirstCharacterCode/Relics/SacrificialEffigy.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/MyFirstCharacterCode/Relics/WeightedDice.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MyFirstCharacterCode/Relics/WeightedDice.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/MyFirstCharacterCode/Relics/ZenGarden.cs" beforeDir="false" afterPath="$PROJECT_DIR$/MyFirstCharacterCode/Relics/ZenGarden.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -98,6 +69,7 @@
     <setting file="file://$PROJECT_DIR$/MyFirstCharacterCode/Cards/Flick.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/MyFirstCharacterCode/Cards/Flirt.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/MyFirstCharacterCode/Cards/Forcefield.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/MyFirstCharacterCode/Cards/GoWhiteBoyGo.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/MyFirstCharacterCode/Cards/Goad.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/MyFirstCharacterCode/Cards/HeartOfTheCards.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/MyFirstCharacterCode/Cards/HolyScrap.cs" root0="FORCE_HIGHLIGHTING" />
@@ -106,6 +78,7 @@
     <setting file="file://$PROJECT_DIR$/MyFirstCharacterCode/Cards/MakeNoise.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/MyFirstCharacterCode/Cards/MakeshiftArmor.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/MyFirstCharacterCode/Cards/NeverPunished.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/MyFirstCharacterCode/Cards/NicheReference.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/MyFirstCharacterCode/Cards/OnEdge.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/MyFirstCharacterCode/Cards/OverThere.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/MyFirstCharacterCode/Cards/Party.cs" root0="FORCE_HIGHLIGHTING" />
@@ -208,61 +181,61 @@
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0857717207980846E-46" />
-      <entry key="MS500" value="7.149469052139179E-10" />
-      <entry key="S2" value="0.00928914828588199" />
-      <entry key="S5" value="0.37978722419466343" />
-      <entry key="S10" value="1.464371744343817" />
-      <entry key="S30" value="3.726535427449364" />
-      <entry key="S60" value="4.787125943268861" />
-      <entry key="M2" value="5.888839778881264" />
-      <entry key="M5" value="8.234502540190727" />
-      <entry key="M10" value="10.838172304873043" />
-      <entry key="M15" value="14.335277031615455" />
-      <entry key="M30" value="41.036754731192694" />
-      <entry key="H1" value="138.5618808845122" />
-      <entry key="H2" value="361.02022638882056" />
-      <entry key="H4" value="784.183113988777" />
-      <entry key="D1" value="2983.235185285741" />
-      <entry key="W1" value="8122.63031508612" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000000000020814" />
+      <entry key="S5" value="1.0000212496705534" />
+      <entry key="S10" value="1.0046097675466108" />
+      <entry key="S30" value="1.1778374654935455" />
+      <entry key="S60" value="1.7522635584015296" />
+      <entry key="M2" value="4.784830816563241" />
+      <entry key="M5" value="19.96251077211997" />
+      <entry key="M10" value="39.49290564399773" />
+      <entry key="M15" value="52.358820542961254" />
+      <entry key="M30" value="81.63367604790996" />
+      <entry key="H1" value="160.23396227876478" />
+      <entry key="H2" value="362.22393492697677" />
+      <entry key="H4" value="775.6855783570368" />
+      <entry key="D1" value="3010.1846239910365" />
+      <entry key="W1" value="8189.858052837619" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0003452669830013" />
-      <entry key="MS500" value="1.2033088765841728" />
-      <entry key="S2" value="1.8433752410487698" />
-      <entry key="S5" value="2.643631366856641" />
-      <entry key="S10" value="3.3755368875744463" />
-      <entry key="S30" value="4.297349811989066" />
-      <entry key="S60" value="4.8183093470943374" />
-      <entry key="M2" value="6.000437642916546" />
-      <entry key="M5" value="8.60461749889111" />
-      <entry key="M10" value="10.49549525290815" />
-      <entry key="M15" value="11.990554959509973" />
-      <entry key="M30" value="20.05558953250232" />
-      <entry key="H1" value="46.885381164404755" />
-      <entry key="H2" value="107.62756858570451" />
-      <entry key="H4" value="214.7114439603631" />
-      <entry key="D1" value="784.6478609294438" />
-      <entry key="W1" value="2239.2562959139277" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="3.933821649866369E-164" />
+      <entry key="S2" value="2.280490033581878E-41" />
+      <entry key="S5" value="9.848179936963403E-17" />
+      <entry key="S10" value="1.816576283585891E-8" />
+      <entry key="S30" value="0.006602915786616184" />
+      <entry key="S60" value="0.20544625930403512" />
+      <entry key="M2" value="1.827872301262894" />
+      <entry key="M5" value="10.332340967758908" />
+      <entry key="M10" value="21.250311229770265" />
+      <entry key="M15" value="28.467822907865102" />
+      <entry key="M30" value="42.80009267768601" />
+      <entry key="H1" value="69.29869227059676" />
+      <entry key="H2" value="127.67486612540856" />
+      <entry key="H4" value="235.01416943731135" />
+      <entry key="D1" value="816.1137480554335" />
+      <entry key="W1" value="2281.129396306601" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.057511771495812394" />
-      <entry key="MS500" value="0.5985753775585082" />
-      <entry key="S2" value="1.4009233939475911" />
-      <entry key="S5" value="2.645439857434329" />
-      <entry key="S10" value="4.535363172849262" />
-      <entry key="S30" value="7.865578982790602" />
-      <entry key="S60" value="9.51240439384979" />
-      <entry key="M2" value="11.829756383456385" />
-      <entry key="M5" value="16.802783895053143" />
-      <entry key="M10" value="21.31068944348921" />
-      <entry key="M15" value="26.30814376689169" />
-      <entry key="M30" value="61.07690191771341" />
-      <entry key="H1" value="185.4269362439224" />
-      <entry key="H2" value="468.6234620301625" />
-      <entry key="H4" value="998.8709778976122" />
-      <entry key="D1" value="3767.8688684995614" />
-      <entry key="W1" value="10361.880069162396" />
+      <entry key="MS100" value="0.9330329915368074" />
+      <entry key="MS500" value="0.9862327044933592" />
+      <entry key="S2" value="0.9965402628291289" />
+      <entry key="S5" value="0.9986320558905922" />
+      <entry key="S10" value="1.0034772448642069" />
+      <entry key="S30" value="1.1782158881330973" />
+      <entry key="S60" value="1.9436314904622647" />
+      <entry key="M2" value="6.582071819459762" />
+      <entry key="M5" value="30.242212535028187" />
+      <entry key="M10" value="60.69207530705775" />
+      <entry key="M15" value="80.78175618967187" />
+      <entry key="M30" value="124.40046878148074" />
+      <entry key="H1" value="229.50454641391738" />
+      <entry key="H2" value="489.87143094146234" />
+      <entry key="H4" value="1010.6745717455077" />
+      <entry key="D1" value="3826.2837245735077" />
+      <entry key="W1" value="10470.980815848776" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -414,6 +387,7 @@
     "Publish to folder.Publish MyFirstCharacter to folder (214).executor": "Run",
     "Publish to folder.Publish MyFirstCharacter to folder (215).executor": "Run",
     "Publish to folder.Publish MyFirstCharacter to folder (216).executor": "Run",
+    "Publish to folder.Publish MyFirstCharacter to folder (217).executor": "Run",
     "Publish to folder.Publish MyFirstCharacter to folder (22).executor": "Run",
     "Publish to folder.Publish MyFirstCharacter to folder (23).executor": "Run",
     "Publish to folder.Publish MyFirstCharacter to folder (24).executor": "Run",
@@ -1554,6 +1528,14 @@
       </riderPublish>
       <method v="2" />
     </configuration>
+    <configuration name="Publish MyFirstCharacter to folder (217)" type="DotNetFolderPublish" factoryName="Publish to folder">
+      <riderPublish configuration="ExportRelease" platform="Any CPU" target_folder="$PROJECT_DIR$/bin/ExportRelease/net9.0/publish" target_framework="net9.0" uuid_high="-3889039966644187381" uuid_low="-7683823886433266317">
+        <runtimes>
+          <item value="Portable" />
+        </runtimes>
+      </riderPublish>
+      <method v="2" />
+    </configuration>
     <configuration name="Publish MyFirstCharacter to folder (21)" type="DotNetFolderPublish" factoryName="Publish to folder">
       <riderPublish configuration="ExportRelease" platform="Any CPU" target_folder="$PROJECT_DIR$/bin/ExportRelease/net9.0/publish" target_framework="net9.0" uuid_high="-3889039966644187381" uuid_low="-7683823886433266317">
         <runtimes>
@@ -2357,7 +2339,7 @@
       <workItem from="1794611777705" duration="2970000" />
       <workItem from="1794625552218" duration="817000" />
       <workItem from="1794845379705" duration="599000" />
-      <workItem from="1796168697406" duration="8669000" />
+      <workItem from="1796168697406" duration="11148000" />
     </task>
     <servers />
   </component>

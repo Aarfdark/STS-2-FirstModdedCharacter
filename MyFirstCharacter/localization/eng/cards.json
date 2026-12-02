@@ -164,8 +164,8 @@
   "MYFIRSTCHARACTER-DIG.description": "#Gain !B! [gold]Block[/gold]. Next turn, gain {Energy:energyIcons()}",
   "MYFIRSTCHARACTER-DIG.title": "Dig",
 
-  "MYFIRSTCHARACTER-REFERENCE.description": "#Deal !D! damage. At the start of combat, this card gains !Keywords! random [gold]{Keywords:plural:Keyword|Keywords}[/gold].",
-  "MYFIRSTCHARACTER-REFERENCE.title": "Reference",
+  "MYFIRSTCHARACTER-NICHE_REFERENCE.description": "#Deal !D! damage. At the start of combat, this card gains !Keywords! random [gold]{Keywords:plural:Keyword|Keywords}[/gold].",
+  "MYFIRSTCHARACTER-NICHE_REFERENCE.title": "Niche Reference",
 
   "MYFIRSTCHARACTER-PRECISION.description": "#The next Attack you play this turn ignores [gold]Block[/gold].",
   "MYFIRSTCHARACTER-PRECISION.title": "Precision",
@@ -271,5 +271,8 @@
   "MYFIRSTCHARACTER-AD_HOC.title": "Ad-Hoc",
 
   "MYFIRSTCHARACTER-CLEARANCE.description": "#Deal !D! damage.\nWhenever you play a card, reduce this card's cost this turn by the number of *Keywords on it.",
-  "MYFIRSTCHARACTER-CLEARANCE.title": "Clearance"
+  "MYFIRSTCHARACTER-CLEARANCE.title": "Clearance",
+
+  "MYFIRSTCHARACTER-GO_WHITE_BOY_GO.description": "#Fill your [gold]Hand[/gold] with random{IfUpgraded:show: upgraded|} Regent cards.",
+  "MYFIRSTCHARACTER-GO_WHITE_BOY_GO.title": "Go White Boy Go"
 }
