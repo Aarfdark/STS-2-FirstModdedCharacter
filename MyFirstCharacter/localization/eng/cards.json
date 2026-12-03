@@ -287,5 +287,8 @@
   "MYFIRSTCHARACTER-AVALANCHE.title": "Avalanche",
 
   "MYFIRSTCHARACTER-PATCHWORK.description": "#Whenever you play a card with a [gold]Keyword[/gold], add a random card with a *Keyword to your [gold]Hand[/gold].",
-  "MYFIRSTCHARACTER-PATCHWORK.title": "Patchwork"
+  "MYFIRSTCHARACTER-PATCHWORK.title": "Patchwork",
+
+  "MYFIRSTCHARACTER-PERCUSSIVE_MAINTENANCE.description": "#Deal !D! damage.\nShuffle your [gold]Discard Pile[/gold] into your [gold]Draw Pile[/gold].\nDraw !C! cards.",
+  "MYFIRSTCHARACTER-PERCUSSIVE_MAINTENANCE.title": "Percussive Maintenance"
 }

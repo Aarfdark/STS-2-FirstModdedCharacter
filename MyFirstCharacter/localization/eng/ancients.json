@@ -7,5 +7,10 @@
   "MYFIRSTCHARACTER-BIG_NEOW.epithet": "hey girl,",
   "MYFIRSTCHARACTER-BIG_NEOW.talk.ANY.0-0r.ancient": "hey girl,",
   "MYFIRSTCHARACTER-BIG_NEOW.talk.firstVisitEver.0-0.ancient": "nice to meet you",
-  "MYFIRSTCHARACTER-BIG_NEOW.title": "Big Neow"
+  "MYFIRSTCHARACTER-BIG_NEOW.title": "Big Neow",
+
+  "MYFIRSTCHARACTER-ALLIE.epithet": "The Amicable",
+  "MYFIRSTCHARACTER-ALLIE.talk.ANY.0-0r.ancient": "Hey, how's it goin'?",
+  "MYFIRSTCHARACTER-ALLIE.talk.firstVisitEver.0-0.ancient": "You seem interesting! Let's be friends!",
+  "MYFIRSTCHARACTER-ALLIE.title": "Allie"
 }

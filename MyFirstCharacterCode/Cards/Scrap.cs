@@ -22,7 +22,7 @@ public class Scrap() : MyFirstCharacterCard(0, CardType.Skill, CardRarity.Token,
     
     public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Exhaust];
     
-    protected override HashSet<CardTag> CanonicalTags => [OctaviaDangerTags.Scrap];
+    protected override HashSet<CardTag> CanonicalTags => [DangerTags.Scrap];
     
     public override bool GainsBlock => GetOwnerMakeshiftArmorAmount(this) > 0M;
     

@@ -3,7 +3,7 @@ using MegaCrit.Sts2.Core.Entities.Cards;
 
 namespace MyFirstCharacter.MyFirstCharacterCode.Tags;
 
-public class OctaviaDangerTags
+public class DangerTags
 {
     [CustomEnum] public static CardTag Scrap;
 }
