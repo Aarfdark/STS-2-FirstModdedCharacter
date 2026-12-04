@@ -128,6 +128,9 @@
 
   "MYFIRSTCHARACTER-PATCHWORK_POWER.description": "#Whenever you play a card with a [gold]Keyword[/gold], add a random card to with a *Keyword your [gold]Hand[/gold].",
   "MYFIRSTCHARACTER-PATCHWORK_POWER.smartDescription": "#Whenever you a card with a [gold]Keyword[/gold], add {Amount} random {Amount:plural:card|cards} with a *Keyword to your [gold]Hand[/gold].",
-  "MYFIRSTCHARACTER-PATCHWORK_POWER.title": "Patchwork"
+  "MYFIRSTCHARACTER-PATCHWORK_POWER.title": "Patchwork",
 
+  "MYFIRSTCHARACTER-INDECISIVENESS_POWER.description": "At the beginning of odd-numbered turns, gain [blue]1[/blue] [gold]Strength[/gold] that turn. At the beginning of even-numbered turns, gain [blue]1[/blue] [gold]Dexterity[/gold] that turn.",
+  "MYFIRSTCHARACTER-INDECISIVENESS_POWER.smartDescription": "At the beginning of odd-numbered turns, gain [blue]{Amount}[/blue] [gold]Strength[/gold] that turn. At the beginning of even-numbered turns, gain [blue]{Amount}[/blue] [gold]Dexterity[/gold] that turn.",
+  "MYFIRSTCHARACTER-INDECISIVENESS_POWER.title": "Indecisiveness"
 }

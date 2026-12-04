@@ -290,5 +290,8 @@
   "MYFIRSTCHARACTER-PATCHWORK.title": "Patchwork",
 
   "MYFIRSTCHARACTER-PERCUSSIVE_MAINTENANCE.description": "#Deal !D! damage.\nShuffle your [gold]Discard Pile[/gold] into your [gold]Draw Pile[/gold].\nDraw !C! cards.",
-  "MYFIRSTCHARACTER-PERCUSSIVE_MAINTENANCE.title": "Percussive Maintenance"
+  "MYFIRSTCHARACTER-PERCUSSIVE_MAINTENANCE.title": "Percussive Maintenance",
+
+  "MYFIRSTCHARACTER-INDECISIVENESS.description": "At the beginning of every odd-numbered turn, gain {IndecisivenessPower:diff()} [gold]Strength[/gold] that turn. At the beginning of every even-numbered turn, gain {IndecisivenessPower:diff()} [gold]Dexterity[/gold] that turn.",
+  "MYFIRSTCHARACTER-INDECISIVENESS.title": "Indecisiveness"
 }
