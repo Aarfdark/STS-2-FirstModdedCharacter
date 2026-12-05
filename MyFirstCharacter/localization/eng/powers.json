@@ -144,5 +144,10 @@
 
   "MYFIRSTCHARACTER-THESAURUS_POWER.description": "#Whenever you play a card with a [gold]Keyword[/gold], gain *Block for each *Keyword on that card.",
   "MYFIRSTCHARACTER-THESAURUS_POWER.smartDescription": "#Whenever you play a card with a [gold]Keyword[/gold], gain [blue]{Amount}[/blue] *Block for each *Keyword on that card.",
-  "MYFIRSTCHARACTER-THESAURUS_POWER.title": "Thesaurus"
+  "MYFIRSTCHARACTER-THESAURUS_POWER.title": "Thesaurus",
+
+  "MYFIRSTCHARACTER-HOARDING_POWER.description": "#At the beginning of your turn, add *Sempiternal to [blue]1[/blue] card in your [gold]Hand[/gold].",
+  "MYFIRSTCHARACTER-HOARDING_POWER.smartDescription": "#At the beginning of your turn, add *Sempiternal to [blue]{Amount}[blue] card in your [gold]Hand[/gold].",
+  "MYFIRSTCHARACTER-HOARDING_POWER.title": "Hoarding",
+  "MYFIRSTCHARACTER-HOARDING_POWER.selectionScreenPrompt": "#Choose a card to add *Sempiternal to."
 }

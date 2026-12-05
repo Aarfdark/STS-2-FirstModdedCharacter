@@ -305,5 +305,8 @@
   "MYFIRSTCHARACTER-CUTES.title": "Cutes",
 
   "MYFIRSTCHARACTER-THESAURUS.description": "#Whenever you play a card with a [gold]Keyword[/gold], gain !ThesaurusPower! *Block for each *Keyword on the card.",
-  "MYFIRSTCHARACTER-THESAURUS.title": "Thesaurus"
+  "MYFIRSTCHARACTER-THESAURUS.title": "Thesaurus",
+
+  "MYFIRSTCHARACTER-HOARDING.description": "#At the beginning of your turn, add *Sempiternal to a card in your [gold]Hand[/gold].",
+  "MYFIRSTCHARACTER-HOARDING.title": "Hoarding"
 }
