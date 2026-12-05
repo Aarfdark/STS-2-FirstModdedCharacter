@@ -157,5 +157,10 @@
 
   "MYFIRSTCHARACTER-FEINT_POWER.description": "#If you do not play any *Attacks during your turn, apply *Charm to ALL enemies.",
   "MYFIRSTCHARACTER-FEINT_POWER.smartDescription": "#If you do not play any *Attacks during your turn, apply [blue]{Amount}[/blue] *Charm to ALL enemies.",
-  "MYFIRSTCHARACTER-FEINT_POWER.title": "Feint"
+  "MYFIRSTCHARACTER-FEINT_POWER.title": "Feint",
+
+  "MYFIRSTCHARACTER-ENCHANTRESS_POWER.description": "#At the beginning of your turn, choose an *Attack to gain randomly *Enchant this combat.",
+  "MYFIRSTCHARACTER-ENCHANTRESS_POWER.smartDescription": "#At the beginning of your turn, choose [blue]{Amount}[/blue] [gold]{Amount:plural:Attack|Attacks}[/gold] to randomly *Enchant this combat.",
+  "MYFIRSTCHARACTER-ENCHANTRESS_POWER.title": "Enchantress",
+  "MYFIRSTCHARACTER-ENCHANTRESS_POWER.selectionScreenPrompt": "#Choose a card to randomly *Enchant."
 }

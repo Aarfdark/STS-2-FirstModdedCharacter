@@ -314,5 +314,8 @@
   "MYFIRSTCHARACTER-TRIAL_AND_ERROR.title": "Trial and Error",
 
   "MYFIRSTCHARACTER-FEINT.description": "#If you do not play any *Attacks during your turn, apply !FeintPower! *Charm to ALL enemies.",
-  "MYFIRSTCHARACTER-FEINT.title": "Feint"
+  "MYFIRSTCHARACTER-FEINT.title": "Feint",
+
+  "MYFIRSTCHARACTER-ENCHANTRESS.description": "#At the beginning of your turn, choose an *Attack to randomly *Enchant this combat.",
+  "MYFIRSTCHARACTER-ENCHANTRESS.title": "Enchantress"
 }

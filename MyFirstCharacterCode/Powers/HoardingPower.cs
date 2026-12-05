@@ -22,7 +22,7 @@ public class HoardingPower() : MyFirstCharacterPower
     {
         if (Owner.Player == null)
             return;
-        CardSelectorPrefs prefs = new CardSelectorPrefs(SelectionScreenPrompt, 1);
+        CardSelectorPrefs prefs = new CardSelectorPrefs(SelectionScreenPrompt, Amount);
         CardModel? card = (await CardSelectCmd.FromHand(choiceContext, Owner.Player, prefs, null, this)).FirstOrDefault();
         if (card == null)
             return;
