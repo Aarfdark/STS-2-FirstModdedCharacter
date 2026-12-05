@@ -293,5 +293,14 @@
   "MYFIRSTCHARACTER-PERCUSSIVE_MAINTENANCE.title": "Percussive Maintenance",
 
   "MYFIRSTCHARACTER-INDECISIVENESS.description": "At the beginning of every odd-numbered turn, gain {IndecisivenessPower:diff()} [gold]Strength[/gold] that turn. At the beginning of every even-numbered turn, gain {IndecisivenessPower:diff()} [gold]Dexterity[/gold] that turn.",
-  "MYFIRSTCHARACTER-INDECISIVENESS.title": "Indecisiveness"
+  "MYFIRSTCHARACTER-INDECISIVENESS.title": "Indecisiveness",
+
+  "MYFIRSTCHARACTER-SLOP.description": "#Deal !D! damage. Next turn, gain !B! [gold]Block[/gold], {IfUpgraded:show:[E][E]|[E]}, and draw !C! {Cards:plural:card|cards}.",
+  "MYFIRSTCHARACTER-SLOP.title": "Slop",
+
+  "MYFIRSTCHARACTER-COLLATERAL_DAMAGE.description": "#Whenever you play a card, deal damage to a random enemy equal to its position in your [gold]Hand[/gold].",
+  "MYFIRSTCHARACTER-COLLATERAL_DAMAGE.title": "Collateral Damage",
+
+  "MYFIRSTCHARACTER-CUTES.description": "#Whenever you apply [gold]Charm[/gold], draw !CutesPower! {CutesPower:plural:card|cards}.",
+  "MYFIRSTCHARACTER-CUTES.title": "Cutes"
 }

@@ -21,24 +21,24 @@ public class PatchworkPower : MyFirstCharacterPower
     
     private class Data
     {
-        public readonly Dictionary<CardModel, int> amountsForPlayedCards = new Dictionary<CardModel, int>();
+        public readonly Dictionary<CardModel, int> AmountsForPlayedCards = new();
     }
 
     public override async Task BeforeCardPlayed(CardPlay cardPlay)
     {
         if (cardPlay.Card.Owner.Creature != Owner || cardPlay.Card.Keywords.Count == 0)
             return;
-        GetInternalData<Data>().amountsForPlayedCards.Add(cardPlay.Card, Amount);
+        GetInternalData<Data>().AmountsForPlayedCards.Add(cardPlay.Card, Amount);
     }
 
     public override async Task AfterCardPlayed(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
-        if (!GetInternalData<Data>().amountsForPlayedCards.Remove(cardPlay.Card, out int _) || Owner.Player == null)
+        if (!GetInternalData<Data>().AmountsForPlayedCards.Remove(cardPlay.Card, out int _) || Owner.Player == null)
             return;
         
         foreach (CardModel card in CardFactory.GetForCombat(Owner.Player,Owner.Player.Character.CardPool.GetUnlockedCards(Owner.Player.UnlockState, Owner.Player.RunState.CardMultiplayerConstraint).Where(c => c.Keywords.Count != 0), Amount, Owner.Player.RunState.Rng.CombatCardGeneration).ToList())
         {
-            await CardPileCmd.AddGeneratedCardToCombat(card, PileType.Hand, this.Owner.Player);
+            await CardPileCmd.AddGeneratedCardToCombat(card, PileType.Hand, Owner.Player);
         }
     }
 }
