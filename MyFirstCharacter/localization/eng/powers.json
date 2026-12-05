@@ -140,5 +140,9 @@
 
   "MYFIRSTCHARACTER-CUTES_POWER.description": "#Whenever you apply [gold]Charm[/gold], draw [blue]1[blue] card.",
   "MYFIRSTCHARACTER-CUTES_POWER.smartDescription": "#Whenever you apply [gold]Charm[/gold], draw [blue]{Amount}[/blue] {CutesPower:plural:card|cards}.",
-  "MYFIRSTCHARACTER-CUTES_POWER.title": "Cutes"
+  "MYFIRSTCHARACTER-CUTES_POWER.title": "Cutes",
+
+  "MYFIRSTCHARACTER-THESAURUS_POWER.description": "#Whenever you play a card with a [gold]Keyword[/gold], gain *Block for each *Keyword on that card.",
+  "MYFIRSTCHARACTER-THESAURUS_POWER.smartDescription": "#Whenever you play a card with a [gold]Keyword[/gold], gain [blue]{Amount}[/blue] *Block for each *Keyword on that card.",
+  "MYFIRSTCHARACTER-THESAURUS_POWER.title": "Thesaurus"
 }

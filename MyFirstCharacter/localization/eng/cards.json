@@ -302,5 +302,8 @@
   "MYFIRSTCHARACTER-COLLATERAL_DAMAGE.title": "Collateral Damage",
 
   "MYFIRSTCHARACTER-CUTES.description": "#Whenever you apply [gold]Charm[/gold], draw !CutesPower! {CutesPower:plural:card|cards}.",
-  "MYFIRSTCHARACTER-CUTES.title": "Cutes"
+  "MYFIRSTCHARACTER-CUTES.title": "Cutes",
+
+  "MYFIRSTCHARACTER-THESAURUS.description": "#Whenever you play a card with a [gold]Keyword[/gold], gain !ThesaurusPower! *Block for each *Keyword on the card.",
+  "MYFIRSTCHARACTER-THESAURUS.title": "Thesaurus"
 }
