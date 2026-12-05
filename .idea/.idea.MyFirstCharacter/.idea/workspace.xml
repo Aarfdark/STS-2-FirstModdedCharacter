@@ -11,10 +11,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="c9fd3728-d0ba-4a13-9855-3d3a0bf53c6f" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/TrialAndError.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/MyFirstCharacterCode/Powers/TrialAndErrorPower.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.godot/editor/filesystem_cache10" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/editor/filesystem_cache10" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.godot/uid_cache.bin" beforeDir="false" afterPath="$PROJECT_DIR$/.godot/uid_cache.bin" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/MyFirstCharacterCode/Cards/Feint.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/MyFirstCharacterCode/Powers/FeintPower.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.MyFirstCharacter/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.MyFirstCharacter/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/MyFirstCharacter/localization/eng/cards.json" beforeDir="false" afterPath="$PROJECT_DIR$/MyFirstCharacter/localization/eng/cards.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/MyFirstCharacter/localization/eng/powers.json" beforeDir="false" afterPath="$PROJECT_DIR$/MyFirstCharacter/localization/eng/powers.json" afterDir="false" />
@@ -67,6 +65,7 @@
     <setting file="file://$PROJECT_DIR$/MyFirstCharacterCode/Cards/Echolalia.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/MyFirstCharacterCode/Cards/Erase.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/MyFirstCharacterCode/Cards/Eyeroll.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/MyFirstCharacterCode/Cards/Feint.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/MyFirstCharacterCode/Cards/Flash.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/MyFirstCharacterCode/Cards/Flick.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/MyFirstCharacterCode/Cards/Flirt.cs" root0="FORCE_HIGHLIGHTING" />
@@ -153,6 +152,7 @@
     <setting file="file://$PROJECT_DIR$/MyFirstCharacterCode/Powers/CutesPower.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/MyFirstCharacterCode/Powers/DusterPower.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/MyFirstCharacterCode/Powers/EyerollPower.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/MyFirstCharacterCode/Powers/FeintPower.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/MyFirstCharacterCode/Powers/FlirtPower.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/MyFirstCharacterCode/Powers/ForcefieldPower.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/MyFirstCharacterCode/Powers/GreasyPower.cs" root0="FORCE_HIGHLIGHTING" />
@@ -190,61 +190,61 @@
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.000000002277345" />
-      <entry key="MS500" value="1.0186846843246269" />
-      <entry key="S2" value="1.3697187203612755" />
-      <entry key="S5" value="1.6716585947540916" />
-      <entry key="S10" value="1.8195477989440838" />
-      <entry key="S30" value="1.9358729826301493" />
-      <entry key="S60" value="2.009311965182266" />
-      <entry key="M2" value="3.367878181619172" />
-      <entry key="M5" value="17.702136621787815" />
-      <entry key="M10" value="45.7214612427696" />
-      <entry key="M15" value="67.10862991671414" />
-      <entry key="M30" value="113.64877401217154" />
-      <entry key="H1" value="202.65306609854835" />
-      <entry key="H2" value="368.1316655051297" />
-      <entry key="H4" value="659.3607322278837" />
-      <entry key="D1" value="3151.1750514703685" />
-      <entry key="W1" value="9069.719771903872" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000000002826837" />
+      <entry key="S5" value="1.0003545609432765" />
+      <entry key="S10" value="1.0424916021603794" />
+      <entry key="S30" value="2.3391906248620833" />
+      <entry key="S60" value="5.261179402353673" />
+      <entry key="M2" value="12.559243919189633" />
+      <entry key="M5" value="35.92940640934059" />
+      <entry key="M10" value="68.32544330631532" />
+      <entry key="M15" value="94.8127633370122" />
+      <entry key="M30" value="153.33784017686844" />
+      <entry key="H1" value="250.42731238284597" />
+      <entry key="H2" value="421.58057405232745" />
+      <entry key="H4" value="717.7158604927627" />
+      <entry key="D1" value="3217.1996684871624" />
+      <entry key="W1" value="9151.098919651033" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="8.490320979417408E-93" />
-      <entry key="S5" value="3.126395105136655E-37" />
-      <entry key="S10" value="1.33507312384091E-18" />
-      <entry key="S30" value="4.294586558422332E-6" />
-      <entry key="S60" value="0.007251615452869658" />
-      <entry key="M2" value="0.357668284426625" />
-      <entry key="M5" value="4.721656187938438" />
-      <entry key="M10" value="13.514778924135562" />
-      <entry key="M15" value="20.290270811601708" />
-      <entry key="M30" value="33.793219282533606" />
-      <entry key="H1" value="56.953249611279794" />
-      <entry key="H2" value="101.60331021247312" />
-      <entry key="H4" value="186.2604710410316" />
-      <entry key="D1" value="882.62937614151" />
-      <entry key="W1" value="2554.5448425130885" />
+      <entry key="MS100" value="2.0752247711871394E-38" />
+      <entry key="MS500" value="2.9070444650786995E-8" />
+      <entry key="S2" value="0.014325497994128421" />
+      <entry key="S5" value="0.24573585709315557" />
+      <entry key="S10" value="0.6896946745829026" />
+      <entry key="S30" value="2.3092361926404057" />
+      <entry key="S60" value="5.956671217210064" />
+      <entry key="M2" value="12.458022818368365" />
+      <entry key="M5" value="22.739921849341876" />
+      <entry key="M10" value="32.188902225966366" />
+      <entry key="M15" value="39.647771832008566" />
+      <entry key="M30" value="55.865638072898456" />
+      <entry key="H1" value="81.2907583752769" />
+      <entry key="H2" value="127.34686230244297" />
+      <entry key="H4" value="212.9672723770381" />
+      <entry key="D1" value="911.388901449265" />
+      <entry key="W1" value="2587.5585266268777" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.965936331094331" />
-      <entry key="MS500" value="1.011596739372249" />
-      <entry key="S2" value="1.3670914968681023" />
-      <entry key="S5" value="1.6703142223229077" />
-      <entry key="S10" value="1.8188037347853534" />
-      <entry key="S30" value="1.935610222044343" />
-      <entry key="S60" value="2.0162591468018136" />
-      <entry key="M2" value="3.7212360725669114" />
-      <entry key="M5" value="22.402086619336192" />
-      <entry key="M10" value="59.2067177337916" />
-      <entry key="M15" value="87.37009272362198" />
-      <entry key="M30" value="147.41865003793114" />
-      <entry key="H1" value="259.58598323425394" />
-      <entry key="H2" value="469.7154398304559" />
-      <entry key="H4" value="845.6024118885039" />
-      <entry key="D1" value="4033.7889626100396" />
-      <entry key="W1" value="11624.257390728431" />
+      <entry key="MS100" value="2.8626531013995635E-9" />
+      <entry key="MS500" value="0.019559328026193236" />
+      <entry key="S2" value="0.3844112481945937" />
+      <entry key="S5" value="0.8906298381117411" />
+      <entry key="S10" value="1.5065058324256502" />
+      <entry key="S30" value="4.5034285144080455" />
+      <entry key="S60" value="11.070400240311265" />
+      <entry key="M2" value="24.881514973929605" />
+      <entry key="M5" value="58.5782808523213" />
+      <entry key="M10" value="100.4512054350195" />
+      <entry key="M15" value="134.4087959971713" />
+      <entry key="M30" value="209.1669937991261" />
+      <entry key="H1" value="331.6906185850895" />
+      <entry key="H2" value="548.9042552388638" />
+      <entry key="H4" value="930.6624802162762" />
+      <entry key="D1" value="4128.572767183849" />
+      <entry key="W1" value="11738.65016471019" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -413,6 +413,7 @@
     "Publish to folder.Publish MyFirstCharacter to folder (23).executor": "Run",
     "Publish to folder.Publish MyFirstCharacter to folder (230).executor": "Run",
     "Publish to folder.Publish MyFirstCharacter to folder (231).executor": "Run",
+    "Publish to folder.Publish MyFirstCharacter to folder (232).executor": "Run",
     "Publish to folder.Publish MyFirstCharacter to folder (24).executor": "Run",
     "Publish to folder.Publish MyFirstCharacter to folder (25).executor": "Run",
     "Publish to folder.Publish MyFirstCharacter to folder (26).executor": "Run",
@@ -1687,6 +1688,14 @@
       </riderPublish>
       <method v="2" />
     </configuration>
+    <configuration name="Publish MyFirstCharacter to folder (232)" type="DotNetFolderPublish" factoryName="Publish to folder">
+      <riderPublish configuration="ExportRelease" platform="Any CPU" target_folder="$PROJECT_DIR$/bin/ExportRelease/net9.0/publish" target_framework="net9.0" uuid_high="-3889039966644187381" uuid_low="-7683823886433266317">
+        <runtimes>
+          <item value="Portable" />
+        </runtimes>
+      </riderPublish>
+      <method v="2" />
+    </configuration>
     <configuration name="Publish MyFirstCharacter to folder (23)" type="DotNetFolderPublish" factoryName="Publish to folder">
       <riderPublish configuration="ExportRelease" platform="Any CPU" target_folder="$PROJECT_DIR$/bin/ExportRelease/net9.0/publish" target_framework="net9.0" uuid_high="-3889039966644187381" uuid_low="-7683823886433266317">
         <runtimes>
@@ -2478,7 +2487,7 @@
       <workItem from="1796238053563" duration="13536000" />
       <workItem from="1796338827272" duration="7849000" />
       <workItem from="1796415763228" duration="5004000" />
-      <workItem from="1796487107249" duration="3866000" />
+      <workItem from="1796487107249" duration="4877000" />
     </task>
     <servers />
   </component>

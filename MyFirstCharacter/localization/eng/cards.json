@@ -311,5 +311,8 @@
   "MYFIRSTCHARACTER-HOARDING.title": "Hoarding",
 
   "MYFIRSTCHARACTER-TRIAL_AND_ERROR.description": "#At the end of your turn, play and *Exhaust !TrialAndErrorPower! random {TrialAndErrorPower:plural:card|cards} from your [gold]Draw Pile[/gold].",
-  "MYFIRSTCHARACTER-TRIAL_AND_ERROR.title": "Trial and Error"
+  "MYFIRSTCHARACTER-TRIAL_AND_ERROR.title": "Trial and Error",
+
+  "MYFIRSTCHARACTER-FEINT.description": "#If you do not play any *Attacks during your turn, apply !FeintPower! *Charm to ALL enemies.",
+  "MYFIRSTCHARACTER-FEINT.title": "Feint"
 }
