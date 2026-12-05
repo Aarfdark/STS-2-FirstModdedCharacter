@@ -149,5 +149,9 @@
   "MYFIRSTCHARACTER-HOARDING_POWER.description": "#At the beginning of your turn, add *Sempiternal to [blue]1[/blue] card in your [gold]Hand[/gold].",
   "MYFIRSTCHARACTER-HOARDING_POWER.smartDescription": "#At the beginning of your turn, add *Sempiternal to [blue]{Amount}[blue] card in your [gold]Hand[/gold].",
   "MYFIRSTCHARACTER-HOARDING_POWER.title": "Hoarding",
-  "MYFIRSTCHARACTER-HOARDING_POWER.selectionScreenPrompt": "#Choose a card to add *Sempiternal to."
+  "MYFIRSTCHARACTER-HOARDING_POWER.selectionScreenPrompt": "#Choose a card to add *Sempiternal to.",
+
+  "MYFIRSTCHARACTER-TRIAL_AND_ERROR_POWER.description": "#At the end of your turn, play and *Exhaust [blue]1[/blue] random card from your [gold]Draw Pile[/gold].",
+  "MYFIRSTCHARACTER-TRIAL_AND_ERROR_POWER.smartDescription": "#At the end of your turn, play and *Exhaust [blue]{Amount}[/blue] random {Amount:plural:card|cards} from your [gold]Draw Pile[/gold].",
+  "MYFIRSTCHARACTER-TRIAL_AND_ERROR_POWER.title": "Trial and Error"
 }

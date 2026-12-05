@@ -308,5 +308,8 @@
   "MYFIRSTCHARACTER-THESAURUS.title": "Thesaurus",
 
   "MYFIRSTCHARACTER-HOARDING.description": "#At the beginning of your turn, add *Sempiternal to a card in your [gold]Hand[/gold].",
-  "MYFIRSTCHARACTER-HOARDING.title": "Hoarding"
+  "MYFIRSTCHARACTER-HOARDING.title": "Hoarding",
+
+  "MYFIRSTCHARACTER-TRIAL_AND_ERROR.description": "#At the end of your turn, play and *Exhaust !TrialAndErrorPower! random {TrialAndErrorPower:plural:card|cards} from your [gold]Draw Pile[/gold].",
+  "MYFIRSTCHARACTER-TRIAL_AND_ERROR.title": "Trial and Error"
 }
