@@ -43,7 +43,7 @@ public class EnchantressPower() : MyFirstCharacterPower
     
     public override async Task AfterPlayerTurnStart(PlayerChoiceContext choiceContext, Player player)
     {
-        if (Owner.Player == null)
+        if (player != Owner.Player)
             return;
         for (int i = 0; i < Amount; ++i)
         {

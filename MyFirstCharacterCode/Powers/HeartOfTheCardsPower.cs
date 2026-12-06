@@ -18,7 +18,7 @@ public class HeartOfTheCardsPower() : MyFirstCharacterPower
 
     public override async Task AfterCardPlayed(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
-        if (Owner.Player == null)
+        if (cardPlay.Player != Owner.Player)
             return;
         int energySpent = cardPlay.Card.EnergyCost.GetResolved();
         var originalEnergy = ModelDb.AllCards.First(

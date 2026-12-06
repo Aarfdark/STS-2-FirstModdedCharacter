@@ -17,13 +17,13 @@ public class IndecisivenessPower() : MyFirstCharacterPower
     public override PowerStackType StackType =>
         PowerStackType.Counter;
     
-    public override PowerInstanceType InstanceType => PowerInstanceType.Instanced;
+    // public override PowerInstanceType InstanceType => PowerInstanceType.Instanced;
 
     private bool _flag;
     
     public override async Task AfterPlayerTurnStart(PlayerChoiceContext choiceContext, Player player)
     {
-        if (Owner.Player == null || Owner.Player.PlayerCombatState == null)
+        if (player != Owner.Player || Owner.Player.PlayerCombatState == null)
             return;
         if (Owner.Player.PlayerCombatState.TurnNumber % 2 == 1)
             await PowerCmd.Apply<StrengthPower>(choiceContext, Owner,

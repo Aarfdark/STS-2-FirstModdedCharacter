@@ -18,7 +18,7 @@ public class AdHocPower() : MyFirstCharacterPower
 
     public override async Task AfterAutoPostPlayPhaseEntered(PlayerChoiceContext choiceContext, Player player)
     {
-        if (Owner.Player == null || PileType.Hand.GetPile(Owner.Player).IsEmpty)
+        if (player != Owner.Player || PileType.Hand.GetPile(Owner.Player).IsEmpty)
             return;
         var hand = PileType.Hand.GetPile(Owner.Player);
         for (int i = 0; i < Amount; ++i)

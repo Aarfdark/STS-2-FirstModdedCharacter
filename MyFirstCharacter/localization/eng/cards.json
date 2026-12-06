@@ -5,7 +5,7 @@
   "MYFIRSTCHARACTER-DEFEND_DANGER.description": "#Gain !B! *Block.",
   "MYFIRSTCHARACTER-DEFEND_DANGER.title": "Defend",
   
-  "MYFIRSTCHARACTER-REORGANIZE.description": "#Draw !C! cards.\nPlace 1 card from your *Hand on top of your [gold]Draw Pile[/gold].",
+  "MYFIRSTCHARACTER-REORGANIZE.description": "#Draw !C! {Cards:plural:card|cards}.\nPlace 1 card from your *Hand on top of your [gold]Draw Pile[/gold].",
   "MYFIRSTCHARACTER-REORGANIZE.title": "Reorganize",
   "MYFIRSTCHARACTER-REORGANIZE.selectionScreenPrompt": "Choose a card to put on top of your Draw Pile.",
   
@@ -215,7 +215,7 @@
   "MYFIRSTCHARACTER-SLIP_THROUGH.title": "Slip Through",
   "MYFIRSTCHARACTER-SLIP_THROUGH.selectionScreenPrompt": "Choose a card to Randomize.",
 
-  "MYFIRSTCHARACTER-UNHINGED_STRIKE.description": "#Deal !D! Damage. *Randomize 1 card -at random -this turn.",
+  "MYFIRSTCHARACTER-UNHINGED_STRIKE.description": "#Deal !D! Damage.\n*Randomize the cost of 1 -random -card this turn.",
   "MYFIRSTCHARACTER-UNHINGED_STRIKE.title": "Unhinged Strike",
   "MYFIRSTCHARACTER-UNHINGED_STRIKE.selectionScreenPrompt": "Choose a card to Randomize.",
 

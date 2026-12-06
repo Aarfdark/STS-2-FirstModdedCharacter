@@ -15,7 +15,7 @@ public class Twinkle() : MyFirstCharacterCard(3,
     CardType.Attack, CardRarity.Basic,
     TargetType.AllEnemies), ITranscendenceCard
 {
-    protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(4, ValueProp.Move), new BlockVar(4, ValueProp.Move)];
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(6, ValueProp.Move), new BlockVar(6, ValueProp.Move)];
     public override IEnumerable<CardKeyword> CanonicalKeywords => [DangerKeywords.Rigged];
     public override bool GainsBlock => true;
 

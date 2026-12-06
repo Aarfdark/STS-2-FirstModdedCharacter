@@ -28,7 +28,7 @@ public class NeverPunishedPower() : MyFirstCharacterPower
     
     public async override Task AfterPlayerTurnStart(PlayerChoiceContext choiceContext, Player player)
     {
-        if (Owner.Player == null)
+        if (player != Owner.Player)
             return;
 
         var allPowers = ModelDb.AllPowers

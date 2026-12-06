@@ -20,6 +20,8 @@ public class BreakItDownPower() : MyFirstCharacterPower
 
     public override async Task AfterCardPlayed(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
+        if (cardPlay.Player != Owner.Player)
+            return;
         int energySpent = cardPlay.Card.EnergyCost.GetResolved();
         var originalEnergy = ModelDb.AllCards.First(
             c => c.Id == cardPlay.Card.Id
